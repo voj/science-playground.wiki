@@ -1,4 +1,4 @@
-[Home](Home)
-[Ruptures](Ruptures)
-[Inversion](Inversion)
-[Hazard](Hazard)
+* [Home](Home)
+* [Ruptures](Ruptures)
+* [Inversion](Inversion)
+* [Hazard](Hazard)
