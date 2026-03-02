@@ -1,0 +1,3 @@
+# Hazard Pages
+
+[Ideas](Ideas)
